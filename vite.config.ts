@@ -13,5 +13,4 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
-  base: '/quotes-of-the-day/',
 });
